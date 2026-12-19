@@ -59,6 +59,8 @@ h1 {
   display: grid;
   gap: 24px;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  max-width: 800px;
+  margin: 0 auto;
 }
 
 .game a {
@@ -119,4 +121,10 @@ h1 {
 
 @media (prefers-reduced-motion: reduce) {
   .game a { transition: none; }
+}
+
+.game .time {
+  margin-top: 12px;
+  color: var(--text);
+  font-size: 14px;
 }
